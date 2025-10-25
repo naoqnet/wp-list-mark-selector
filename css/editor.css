@@ -1,0 +1,655 @@
+/* Custom List Styles - Editor CSS */
+/* Version: 1.0.0 */
+/* エディタ内でのプレビュー用スタイル */
+
+/* ==========================================================================
+   リストマーカースタイル - エディタ版
+   ========================================================================== */
+
+/* 丸数字 */
+.editor-styles-wrapper ul.list-marker-circle-number,
+.editor-styles-wrapper ol.list-marker-circle-number,
+.editor-styles-wrapper .list-marker-circle-number ul,
+.editor-styles-wrapper .list-marker-circle-number ol {
+    list-style: none;
+    counter-reset: list-counter;
+}
+
+.editor-styles-wrapper ul.list-marker-circle-number > li,
+.editor-styles-wrapper ol.list-marker-circle-number > li,
+.editor-styles-wrapper .list-marker-circle-number ul > li,
+.editor-styles-wrapper .list-marker-circle-number ol > li {
+    position: relative;
+    padding-left: 2.5em;
+    counter-increment: list-counter;
+}
+
+.editor-styles-wrapper ul.list-marker-circle-number > li::before,
+.editor-styles-wrapper ol.list-marker-circle-number > li::before,
+.editor-styles-wrapper .list-marker-circle-number ul > li::before,
+.editor-styles-wrapper .list-marker-circle-number ol > li::before {
+    content: counter(list-counter);
+    position: absolute;
+    left: 0;
+    top: 0.1em;
+    width: 1.8em;
+    height: 1.8em;
+    border-radius: 50%;
+    background: #4a5568;
+    color: white;
+    text-align: center;
+    line-height: 1.8em;
+    font-weight: bold;
+}
+
+/* 順位 */
+.editor-styles-wrapper ul.list-marker-ranking,
+.editor-styles-wrapper ol.list-marker-ranking,
+.editor-styles-wrapper .list-marker-ranking ul,
+.editor-styles-wrapper .list-marker-ranking ol {
+    list-style: none;
+    list-style-type: none;
+    counter-reset: list-counter;
+}
+
+.editor-styles-wrapper ul.list-marker-ranking > li,
+.editor-styles-wrapper ol.list-marker-ranking > li,
+.editor-styles-wrapper .list-marker-ranking ul > li,
+.editor-styles-wrapper .list-marker-ranking ol > li {
+    position: relative;
+    padding-left: 2.5em;
+    counter-increment: list-counter;
+    list-style-type: none;
+    margin-bottom: 0.5em;
+    min-height: 2em;
+}
+
+.editor-styles-wrapper ul.list-marker-ranking > li::before,
+.editor-styles-wrapper ol.list-marker-ranking > li::before,
+.editor-styles-wrapper .list-marker-ranking ul > li::before,
+.editor-styles-wrapper .list-marker-ranking ol > li::before {
+    content: counter(list-counter);
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 1.6em;
+    height: 1.6em;
+    border-radius: 50%;
+    background: #4a5568;
+    color: white;
+    text-align: center;
+    line-height: 1.6em;
+    font-weight: bold;
+    font-size: 0.9em;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+/* 1位 - 金 */
+.editor-styles-wrapper ul.list-marker-ranking > li:nth-child(1)::before,
+.editor-styles-wrapper ol.list-marker-ranking > li:nth-child(1)::before,
+.editor-styles-wrapper .list-marker-ranking ul > li:nth-child(1)::before,
+.editor-styles-wrapper .list-marker-ranking ol > li:nth-child(1)::before {
+    background: linear-gradient(135deg, #ffd700, #ffed4e);
+    color: #333;
+}
+
+/* 2位 - シルバー */
+.editor-styles-wrapper ul.list-marker-ranking > li:nth-child(2)::before,
+.editor-styles-wrapper ol.list-marker-ranking > li:nth-child(2)::before,
+.editor-styles-wrapper .list-marker-ranking ul > li:nth-child(2)::before,
+.editor-styles-wrapper .list-marker-ranking ol > li:nth-child(2)::before {
+    background: linear-gradient(135deg, #c0c0c0, #e8e8e8);
+    color: #333;
+}
+
+/* 3位 - 銅 */
+.editor-styles-wrapper ul.list-marker-ranking > li:nth-child(3)::before,
+.editor-styles-wrapper ol.list-marker-ranking > li:nth-child(3)::before,
+.editor-styles-wrapper .list-marker-ranking ul > li:nth-child(3)::before,
+.editor-styles-wrapper .list-marker-ranking ol > li:nth-child(3)::before {
+    background: linear-gradient(135deg, #cd7f32, #e8a87c);
+    color: white;
+}
+
+/* ステップ */
+.editor-styles-wrapper ul.list-marker-step,
+.editor-styles-wrapper ol.list-marker-step,
+.editor-styles-wrapper .list-marker-step ul,
+.editor-styles-wrapper .list-marker-step ol {
+    list-style: none;
+    counter-reset: list-counter;
+}
+
+.editor-styles-wrapper ul.list-marker-step > li,
+.editor-styles-wrapper ol.list-marker-step > li,
+.editor-styles-wrapper .list-marker-step ul > li,
+.editor-styles-wrapper .list-marker-step ol > li {
+    position: relative;
+    padding-left: 3em;
+    counter-increment: list-counter;
+    margin-bottom: 1.5em;
+}
+
+.editor-styles-wrapper ul.list-marker-step > li::before,
+.editor-styles-wrapper ol.list-marker-step > li::before,
+.editor-styles-wrapper .list-marker-step ul > li::before,
+.editor-styles-wrapper .list-marker-step ol > li::before {
+    content: counter(list-counter);
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 2em;
+    height: 2em;
+    border-radius: 50%;
+    border: 2px solid #4b5563;
+    background: white;
+    color: #4b5563;
+    text-align: center;
+    line-height: 2em;
+    font-weight: bold;
+    font-size: 0.9em;
+}
+
+.editor-styles-wrapper ul.list-marker-step > li::after,
+.editor-styles-wrapper ol.list-marker-step > li::after,
+.editor-styles-wrapper .list-marker-step ul > li::after,
+.editor-styles-wrapper .list-marker-step ol > li::after {
+    content: "";
+    position: absolute;
+    left: 0.95em;
+    top: 2em;
+    width: 2px;
+    height: calc(100% + 1.5em);
+    background: #d1d5db;
+    z-index: -1;
+}
+
+.editor-styles-wrapper ul.list-marker-step > li:last-child::after,
+.editor-styles-wrapper ol.list-marker-step > li:last-child::after,
+.editor-styles-wrapper .list-marker-step ul > li:last-child::after,
+.editor-styles-wrapper .list-marker-step ol > li:last-child::after {
+    display: none;
+}
+
+/* チェック */
+.editor-styles-wrapper ul.list-marker-check,
+.editor-styles-wrapper ol.list-marker-check,
+.editor-styles-wrapper .list-marker-check ul,
+.editor-styles-wrapper .list-marker-check ol {
+    list-style: none;
+}
+
+.editor-styles-wrapper ul.list-marker-check > li,
+.editor-styles-wrapper ol.list-marker-check > li,
+.editor-styles-wrapper .list-marker-check ul > li,
+.editor-styles-wrapper .list-marker-check ol > li {
+    position: relative;
+    padding-left: 2em;
+}
+
+.editor-styles-wrapper ul.list-marker-check > li::before,
+.editor-styles-wrapper ol.list-marker-check > li::before,
+.editor-styles-wrapper .list-marker-check ul > li::before,
+.editor-styles-wrapper .list-marker-check ol > li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #10b981;
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+/* チェック有効 */
+.editor-styles-wrapper ul.list-marker-check-active,
+.editor-styles-wrapper ol.list-marker-check-active,
+.editor-styles-wrapper .list-marker-check-active ul,
+.editor-styles-wrapper .list-marker-check-active ol {
+    list-style: none;
+}
+
+.editor-styles-wrapper ul.list-marker-check-active > li,
+.editor-styles-wrapper ol.list-marker-check-active > li,
+.editor-styles-wrapper .list-marker-check-active ul > li,
+.editor-styles-wrapper .list-marker-check-active ol > li {
+    position: relative;
+    padding-left: 2em;
+}
+
+.editor-styles-wrapper ul.list-marker-check-active > li::before,
+.editor-styles-wrapper ol.list-marker-check-active > li::before,
+.editor-styles-wrapper .list-marker-check-active ul > li::before,
+.editor-styles-wrapper .list-marker-check-active ol > li::before {
+    content: "☑";
+    position: absolute;
+    left: 0;
+    color: #10b981;
+    font-size: 1.2em;
+}
+
+/* チェック無効 */
+.editor-styles-wrapper ul.list-marker-check-inactive,
+.editor-styles-wrapper ol.list-marker-check-inactive,
+.editor-styles-wrapper .list-marker-check-inactive ul,
+.editor-styles-wrapper .list-marker-check-inactive ol {
+    list-style: none;
+}
+
+.editor-styles-wrapper ul.list-marker-check-inactive > li,
+.editor-styles-wrapper ol.list-marker-check-inactive > li,
+.editor-styles-wrapper .list-marker-check-inactive ul > li,
+.editor-styles-wrapper .list-marker-check-inactive ol > li {
+    position: relative;
+    padding-left: 2em;
+}
+
+.editor-styles-wrapper ul.list-marker-check-inactive > li::before,
+.editor-styles-wrapper ol.list-marker-check-inactive > li::before,
+.editor-styles-wrapper .list-marker-check-inactive ul > li::before,
+.editor-styles-wrapper .list-marker-check-inactive ol > li::before {
+    content: "☐";
+    position: absolute;
+    left: 0;
+    color: #9ca3af;
+    font-size: 1.2em;
+}
+
+/* 丸 */
+.editor-styles-wrapper ul.list-marker-circle,
+.editor-styles-wrapper ol.list-marker-circle,
+.editor-styles-wrapper .list-marker-circle ul,
+.editor-styles-wrapper .list-marker-circle ol {
+    list-style: none;
+}
+
+.editor-styles-wrapper ul.list-marker-circle > li,
+.editor-styles-wrapper ol.list-marker-circle > li,
+.editor-styles-wrapper .list-marker-circle ul > li,
+.editor-styles-wrapper .list-marker-circle ol > li {
+    position: relative;
+    padding-left: 2em;
+}
+
+.editor-styles-wrapper ul.list-marker-circle > li::before,
+.editor-styles-wrapper ol.list-marker-circle > li::before,
+.editor-styles-wrapper .list-marker-circle ul > li::before,
+.editor-styles-wrapper .list-marker-circle ol > li::before {
+    content: "○";
+    position: absolute;
+    left: 0;
+    color: #10b981;
+    font-size: 1em;
+    font-weight: bold;
+    top: 0.2em;
+}
+
+/* 三角 */
+.editor-styles-wrapper ul.list-marker-triangle,
+.editor-styles-wrapper ol.list-marker-triangle,
+.editor-styles-wrapper .list-marker-triangle ul,
+.editor-styles-wrapper .list-marker-triangle ol {
+    list-style: none;
+}
+
+.editor-styles-wrapper ul.list-marker-triangle > li,
+.editor-styles-wrapper ol.list-marker-triangle > li,
+.editor-styles-wrapper .list-marker-triangle ul > li,
+.editor-styles-wrapper .list-marker-triangle ol > li {
+    position: relative;
+    padding-left: 2em;
+}
+
+.editor-styles-wrapper ul.list-marker-triangle > li::before,
+.editor-styles-wrapper ol.list-marker-triangle > li::before,
+.editor-styles-wrapper .list-marker-triangle ul > li::before,
+.editor-styles-wrapper .list-marker-triangle ol > li::before {
+    content: "△";
+    position: absolute;
+    left: 0;
+    color: #d97706;
+    font-size: 1em;
+    font-weight: bold;
+    top: 0.2em;
+}
+
+/* バツ */
+.editor-styles-wrapper ul.list-marker-cross,
+.editor-styles-wrapper ol.list-marker-cross,
+.editor-styles-wrapper .list-marker-cross ul,
+.editor-styles-wrapper .list-marker-cross ol {
+    list-style: none;
+}
+
+.editor-styles-wrapper ul.list-marker-cross > li,
+.editor-styles-wrapper ol.list-marker-cross > li,
+.editor-styles-wrapper .list-marker-cross ul > li,
+.editor-styles-wrapper .list-marker-cross ol > li {
+    position: relative;
+    padding-left: 2em;
+}
+
+.editor-styles-wrapper ul.list-marker-cross > li::before,
+.editor-styles-wrapper ol.list-marker-cross > li::before,
+.editor-styles-wrapper .list-marker-cross ul > li::before,
+.editor-styles-wrapper .list-marker-cross ol > li::before {
+    content: "✗";
+    position: absolute;
+    left: 0;
+    color: #ef4444;
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+/* 情報 */
+.editor-styles-wrapper ul.list-marker-info,
+.editor-styles-wrapper ol.list-marker-info,
+.editor-styles-wrapper .list-marker-info ul,
+.editor-styles-wrapper .list-marker-info ol {
+    list-style: none;
+}
+
+.editor-styles-wrapper ul.list-marker-info > li,
+.editor-styles-wrapper ol.list-marker-info > li,
+.editor-styles-wrapper .list-marker-info ul > li,
+.editor-styles-wrapper .list-marker-info ol > li {
+    position: relative;
+    padding-left: 2em;
+}
+
+.editor-styles-wrapper ul.list-marker-info > li::before,
+.editor-styles-wrapper ol.list-marker-info > li::before,
+.editor-styles-wrapper .list-marker-info ul > li::before,
+.editor-styles-wrapper .list-marker-info ol > li::before {
+    content: "ℹ";
+    position: absolute;
+    left: 0;
+    color: #3b82f6;
+    font-weight: bold;
+    font-size: 1.3em;
+}
+
+/* 疑問 */
+.editor-styles-wrapper ul.list-marker-question,
+.editor-styles-wrapper ol.list-marker-question,
+.editor-styles-wrapper .list-marker-question ul,
+.editor-styles-wrapper .list-marker-question ol {
+    list-style: none;
+}
+
+.editor-styles-wrapper ul.list-marker-question > li,
+.editor-styles-wrapper ol.list-marker-question > li,
+.editor-styles-wrapper .list-marker-question ul > li,
+.editor-styles-wrapper .list-marker-question ol > li {
+    position: relative;
+    padding-left: 2em;
+}
+
+.editor-styles-wrapper ul.list-marker-question > li::before,
+.editor-styles-wrapper ol.list-marker-question > li::before,
+.editor-styles-wrapper .list-marker-question ul > li::before,
+.editor-styles-wrapper .list-marker-question ol > li::before {
+    content: "？";
+    position: absolute;
+    left: 0;
+    color: #8b5cf6;
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+/* 警告 */
+.editor-styles-wrapper ul.list-marker-warning,
+.editor-styles-wrapper ol.list-marker-warning,
+.editor-styles-wrapper .list-marker-warning ul,
+.editor-styles-wrapper .list-marker-warning ol {
+    list-style: none;
+}
+
+.editor-styles-wrapper ul.list-marker-warning > li,
+.editor-styles-wrapper ol.list-marker-warning > li,
+.editor-styles-wrapper .list-marker-warning ul > li,
+.editor-styles-wrapper .list-marker-warning ol > li {
+    position: relative;
+    padding-left: 2em;
+}
+
+.editor-styles-wrapper ul.list-marker-warning > li::before,
+.editor-styles-wrapper ol.list-marker-warning > li::before,
+.editor-styles-wrapper .list-marker-warning ul > li::before,
+.editor-styles-wrapper .list-marker-warning ol > li::before {
+    content: "⚠";
+    position: absolute;
+    left: 0;
+    color: #f59e0b;
+    font-size: 1.2em;
+}
+
+/* 肉球 */
+.editor-styles-wrapper ul.list-marker-paw,
+.editor-styles-wrapper ol.list-marker-paw,
+.editor-styles-wrapper .list-marker-paw ul,
+.editor-styles-wrapper .list-marker-paw ol {
+    list-style: none;
+}
+
+.editor-styles-wrapper ul.list-marker-paw > li,
+.editor-styles-wrapper ol.list-marker-paw > li,
+.editor-styles-wrapper .list-marker-paw ul > li,
+.editor-styles-wrapper .list-marker-paw ol > li {
+    position: relative;
+    padding-left: 2em;
+}
+
+.editor-styles-wrapper ul.list-marker-paw > li::before,
+.editor-styles-wrapper ol.list-marker-paw > li::before,
+.editor-styles-wrapper .list-marker-paw ul > li::before,
+.editor-styles-wrapper .list-marker-paw ol > li::before {
+    content: "🐾";
+    position: absolute;
+    left: 0;
+    font-size: 1em;
+}
+
+/* サムアップ */
+.editor-styles-wrapper ul.list-marker-thumbs-up,
+.editor-styles-wrapper ol.list-marker-thumbs-up,
+.editor-styles-wrapper .list-marker-thumbs-up ul,
+.editor-styles-wrapper .list-marker-thumbs-up ol {
+    list-style: none;
+}
+
+.editor-styles-wrapper ul.list-marker-thumbs-up > li,
+.editor-styles-wrapper ol.list-marker-thumbs-up > li,
+.editor-styles-wrapper .list-marker-thumbs-up ul > li,
+.editor-styles-wrapper .list-marker-thumbs-up ol > li {
+    position: relative;
+    padding-left: 2em;
+}
+
+.editor-styles-wrapper ul.list-marker-thumbs-up > li::before,
+.editor-styles-wrapper ol.list-marker-thumbs-up > li::before,
+.editor-styles-wrapper .list-marker-thumbs-up ul > li::before,
+.editor-styles-wrapper .list-marker-thumbs-up ol > li::before {
+    content: "👍";
+    position: absolute;
+    left: 0;
+    font-size: 1em;
+}
+
+/* サムダウン */
+.editor-styles-wrapper ul.list-marker-thumbs-down,
+.editor-styles-wrapper ol.list-marker-thumbs-down,
+.editor-styles-wrapper .list-marker-thumbs-down ul,
+.editor-styles-wrapper .list-marker-thumbs-down ol {
+    list-style: none;
+}
+
+.editor-styles-wrapper ul.list-marker-thumbs-down > li,
+.editor-styles-wrapper ol.list-marker-thumbs-down > li,
+.editor-styles-wrapper .list-marker-thumbs-down ul > li,
+.editor-styles-wrapper .list-marker-thumbs-down ol > li {
+    position: relative;
+    padding-left: 2em;
+}
+
+.editor-styles-wrapper ul.list-marker-thumbs-down > li::before,
+.editor-styles-wrapper ol.list-marker-thumbs-down > li::before,
+.editor-styles-wrapper .list-marker-thumbs-down ul > li::before,
+.editor-styles-wrapper .list-marker-thumbs-down ol > li::before {
+    content: "👎";
+    position: absolute;
+    left: 0;
+    font-size: 1em;
+}
+
+/* コメント */
+.editor-styles-wrapper ul.list-marker-comment,
+.editor-styles-wrapper ol.list-marker-comment,
+.editor-styles-wrapper .list-marker-comment ul,
+.editor-styles-wrapper .list-marker-comment ol {
+    list-style: none;
+}
+
+.editor-styles-wrapper ul.list-marker-comment > li,
+.editor-styles-wrapper ol.list-marker-comment > li,
+.editor-styles-wrapper .list-marker-comment ul > li,
+.editor-styles-wrapper .list-marker-comment ol > li {
+    position: relative;
+    padding-left: 2em;
+}
+
+.editor-styles-wrapper ul.list-marker-comment > li::before,
+.editor-styles-wrapper ol.list-marker-comment > li::before,
+.editor-styles-wrapper .list-marker-comment ul > li::before,
+.editor-styles-wrapper .list-marker-comment ol > li::before {
+    content: "💬";
+    position: absolute;
+    left: 0;
+    font-size: 1em;
+}
+
+/* 男性 */
+.editor-styles-wrapper ul.list-marker-male,
+.editor-styles-wrapper ol.list-marker-male,
+.editor-styles-wrapper .list-marker-male ul,
+.editor-styles-wrapper .list-marker-male ol {
+    list-style: none;
+}
+
+.editor-styles-wrapper ul.list-marker-male > li,
+.editor-styles-wrapper ol.list-marker-male > li,
+.editor-styles-wrapper .list-marker-male ul > li,
+.editor-styles-wrapper .list-marker-male ol > li {
+    position: relative;
+    padding-left: 2em;
+}
+
+.editor-styles-wrapper ul.list-marker-male > li::before,
+.editor-styles-wrapper ol.list-marker-male > li::before,
+.editor-styles-wrapper .list-marker-male ul > li::before,
+.editor-styles-wrapper .list-marker-male ol > li::before {
+    content: "👨";
+    position: absolute;
+    left: 0;
+    font-size: 1em;
+}
+
+/* 女性 */
+.editor-styles-wrapper ul.list-marker-female,
+.editor-styles-wrapper ol.list-marker-female,
+.editor-styles-wrapper .list-marker-female ul,
+.editor-styles-wrapper .list-marker-female ol {
+    list-style: none;
+}
+
+.editor-styles-wrapper ul.list-marker-female > li,
+.editor-styles-wrapper ol.list-marker-female > li,
+.editor-styles-wrapper .list-marker-female ul > li,
+.editor-styles-wrapper .list-marker-female ol > li {
+    position: relative;
+    padding-left: 2em;
+}
+
+.editor-styles-wrapper ul.list-marker-female > li::before,
+.editor-styles-wrapper ol.list-marker-female > li::before,
+.editor-styles-wrapper .list-marker-female ul > li::before,
+.editor-styles-wrapper .list-marker-female ol > li::before {
+    content: "👩";
+    position: absolute;
+    left: 0;
+    font-size: 1em;
+}
+
+/* ==========================================================================
+   ボーダースタイル - エディタ版
+   ========================================================================== */
+
+/* シンプル */
+.editor-styles-wrapper ul.list-border-simple,
+.editor-styles-wrapper ol.list-border-simple,
+.editor-styles-wrapper .list-border-simple ul,
+.editor-styles-wrapper .list-border-simple ol {
+    border: 1px solid #d1d5db;
+    padding: 1em 1em 1em 2.5em;
+    border-radius: 4px;
+}
+
+/* 太線 */
+.editor-styles-wrapper ul.list-border-bold,
+.editor-styles-wrapper ol.list-border-bold,
+.editor-styles-wrapper .list-border-bold ul,
+.editor-styles-wrapper .list-border-bold ol {
+    border: 3px solid #4b5563;
+    padding: 1em 1em 1em 2.5em;
+    border-radius: 4px;
+}
+
+/* 点線 */
+.editor-styles-wrapper ul.list-border-dotted,
+.editor-styles-wrapper ol.list-border-dotted,
+.editor-styles-wrapper .list-border-dotted ul,
+.editor-styles-wrapper .list-border-dotted ol {
+    border: 2px dotted #6b7280;
+    padding: 1em 1em 1em 2.5em;
+    border-radius: 4px;
+}
+
+/* 破線 */
+.editor-styles-wrapper ul.list-border-dashed,
+.editor-styles-wrapper ol.list-border-dashed,
+.editor-styles-wrapper .list-border-dashed ul,
+.editor-styles-wrapper .list-border-dashed ol {
+    border: 2px dashed #6b7280;
+    padding: 1em 1em 1em 2.5em;
+    border-radius: 4px;
+}
+
+/* 二重線 */
+.editor-styles-wrapper ul.list-border-double,
+.editor-styles-wrapper ol.list-border-double,
+.editor-styles-wrapper .list-border-double ul,
+.editor-styles-wrapper .list-border-double ol {
+    border: 3px double #4b5563;
+    padding: 1em 1em 1em 2.5em;
+    border-radius: 4px;
+}
+
+/* 影付き */
+.editor-styles-wrapper ul.list-border-shadow,
+.editor-styles-wrapper ol.list-border-shadow,
+.editor-styles-wrapper .list-border-shadow ul,
+.editor-styles-wrapper .list-border-shadow ol {
+    border: 1px solid #e5e7eb;
+    padding: 1em 1em 1em 2.5em;
+    border-radius: 4px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* 角丸 */
+.editor-styles-wrapper ul.list-border-rounded,
+.editor-styles-wrapper ol.list-border-rounded,
+.editor-styles-wrapper .list-border-rounded ul,
+.editor-styles-wrapper .list-border-rounded ol {
+    border: 2px solid #3b82f6;
+    padding: 1em 1em 1em 2.5em;
+    border-radius: 12px;
+    background: #eff6ff;
+}
